@@ -31,7 +31,7 @@ export function WarmupRamp() {
       </svg>
       <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-[12.5px] text-fd-muted-foreground">
         <span className="inline-flex items-center gap-2"><span className="h-0.5 w-5 bg-emerald-500" />Start at 10, add 1 a day, stop at 40</span>
-        <span className="inline-flex items-center gap-2"><span className="h-0.5 w-5 border-t-2 border-dashed border-rose-500" />Climbing to 100 a day looks unnatural</span>
+        <span className="inline-flex items-center gap-2"><svg width="20" height="2" aria-hidden="true"><line x1="0" y1="1" x2="20" y2="1" strokeWidth="2" strokeDasharray="4 3" className="stroke-rose-500" /></svg>Climbing to 100 a day looks unnatural</span>
       </div>
     </Frame>
   );
