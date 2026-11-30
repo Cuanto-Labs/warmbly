@@ -728,7 +728,7 @@ private struct UniboxMessageRow: View {
     }
 
     private var railSegment: some View {
-        Rectangle()
+        Rectangle() // accent-border-ok: neutral thread-timeline connector, not a card stripe
             .fill(WTheme.hairlineStrong)
             .frame(width: 2)
     }

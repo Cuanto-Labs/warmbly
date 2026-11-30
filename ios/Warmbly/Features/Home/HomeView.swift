@@ -731,7 +731,7 @@ struct HomeView: View {
                 .monospacedDigit()
                 .foregroundStyle(timeColor)
                 .frame(width: 50, alignment: .leading)
-            Capsule().fill(tint).frame(width: 3, height: 36)
+            Circle().fill(tint).frame(width: 8, height: 8)
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
                     .font(.system(size: 15, weight: .medium))

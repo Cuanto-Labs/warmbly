@@ -349,10 +349,9 @@ struct CRMMeetingsView: View {
                 }
             }
             .frame(width: 66, alignment: .trailing)
-            Capsule()
+            Circle()
                 .fill(live ? WTheme.positive : meeting.statusTone.color.opacity(canceled ? 0.35 : 0.85))
-                .frame(width: 3.5)
-                .padding(.vertical, 2)
+                .frame(width: 8, height: 8)
             VStack(alignment: .leading, spacing: 4) {
                 Text(meeting.displayTitle)
                     .font(.system(size: 15.5, weight: .medium))

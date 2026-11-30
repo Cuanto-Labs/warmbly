@@ -136,7 +136,7 @@ function StepLine({ step }: { step: AgentToolStep }) {
                     <CheckIcon className="size-2.5" strokeWidth={3} />
                 </motion.span>
             ) : (
-                <span className="size-3.5 shrink-0 animate-spin rounded-full border-[1.5px] border-slate-200 border-t-sky-500" />
+                <span className="size-3.5 shrink-0 animate-spin rounded-full border-[1.5px] border-slate-200 border-t-slate-500" />
             )}
             <span
                 className={cn(

@@ -385,8 +385,9 @@
     color: var(--pt-ink-2);
     font-size: 13px;
     line-height: 1.5;
-    border-left: 2px solid var(--pt-halo);
-    padding-left: 10px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--pt-halo) 35%, transparent);
     overflow-wrap: anywhere;
 }
 .wr-chip {
