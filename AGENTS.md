@@ -1,4 +1,14 @@
-# Warmbly Agent Notes
+# warmbly — self-hosted cold email + warmup platform (our fork of Warmbly)
+
+Cuanto Labs' own cold-email sending and mailbox-warmup platform: campaigns, warmup, Unibox replies, workers, webhooks. Our fork of upstream `warmbly/warmbly` (remote `origin`, never push there); our remote is `cuanto` (Cuanto-Labs/warmbly), where we carry fixes such as the no-accent-border UI treatment. Aka: Warmbly, warmbly.com upstream, cold email, warmup, Unibox, mailbox warmup.
+
+## Quick facts
+
+- **Stack:** Go 1.26 backend + workers + consumer (`cmd/backend`, `cmd/worker`, `cmd/consumer`, `cmd/migrate`, `cmd/cli`), Postgres, Redis, NATS; React/Vite app (`web/`), admin (`admin/`), marketing site (`site/`), docs (`docs/`)
+- **Run:** `make dev` (docker infra + go run + pnpm; `make up` = full compose) · **Check:** `make lint` (gofmt + migration/dockerfile checks), `gofmt -l ./...` · in `web/`: `pnpm typecheck`, `pnpm lint`, `pnpm test:run` (same per frontend tree)
+- **Ship:** GitHub Actions in `.github/workflows` (`ci.yml`, `release.yml`, `deploy-aws.yml`, `coolify.yml`); upstream publishes release images · **Prod:** not stated in the repo; check the fleet registry
+- **Base branch:** `main` (no `dev`; fork remote `cuanto`) · **Home:** `hop where warmbly`
+- **Start here:** `Makefile` — dev/up/lint targets; `internal/` — backend code; `internal/tasks/warmup_library_*.go` — warmup content; migrations are numbered against `main` (`make check-migrations`)
 
 ## Purpose
 
